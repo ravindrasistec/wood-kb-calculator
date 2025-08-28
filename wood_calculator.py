@@ -49,13 +49,13 @@ st.markdown("### ➕ Enter New Wood Piece")
 with st.container():
     c1, c2, c3, c4 = st.columns(4)
     with c1:
-        girth_ft = st.number_input("Girth (ft)", min_value=0, step=1, value=5, key="gft")
+        girth_ft = st.number_input("Girth (Feet)", min_value=0, step=1, value=5, key="gft")
     with c2:
-        girth_in = st.number_input("Girth (in)", min_value=0, max_value=11, step=1, value=0, key="gin")
+        girth_in = st.number_input("Girth (Inches)", min_value=0, max_value=11, step=1, value=0, key="gin")
     with c3:
-        length_ft = st.number_input("Length (ft)", min_value=0, step=1, value=10, key="lft")
+        length_ft = st.number_input("Length (Feet)", min_value=0, step=1, value=10, key="lft")
     with c4:
-        length_in = st.number_input("Length (in)", min_value=0, max_value=11, step=1, value=0, key="lin")
+        length_in = st.number_input("Length (Inches)", min_value=0, max_value=11, step=1, value=0, key="lin")
 
     category = st.selectbox("Category", ["Maal", "Packing"], key="cat")
 
@@ -178,3 +178,4 @@ if st.session_state.logs:
 
 # ---- Footer ----
 st.markdown("<div class='footer'>Made by Laxmi Kant Sharma 🪵 | For Personal Use Only</div>", unsafe_allow_html=True)
+
